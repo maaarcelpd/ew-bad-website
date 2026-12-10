@@ -1,8 +1,8 @@
-.color-box { background-color: red; 
+.color-box { background-color: brown; 
            width: 40px;
            height: 20px;}
-.color-box2 { background-color: blue; 
+.color-box2 { background-color: dark green; 
             width: 20px;
            height: 40px;}
-p { background-color: dark gray;
+p { background-color: yellow;
  color: white; }
