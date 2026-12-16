@@ -1,16 +1,16 @@
-.color-box { background-color: red;
+.color-box { background-color: dark green;
            width: 40px;
            height: 20px;
            border: 2px solid black;
            margin: 8px;
            position: relative;
            float: left;}
-.color-box2 { background-color: blue;
+.color-box2 { background-color: yellow;
             width: 20px;
            height: 40px;
            padding: 6px;
            position: absolute;}
-p { background-color: darkgray;
+p { background-color: brown;
  color: white;
  padding: 4px;
  margin: 10px;
@@ -49,16 +49,16 @@ p { background-color: darkgray;
 }
 
 .home-page {
-  background-color: yellow;
+  background-color: dark green;
   min-height: 100vh;
 }
 
 .page-two {
-  background-color: cyan;
+  background-color: yellow;
   min-height: 100vh;
 }
 
 .page-three {
-  background: linear-gradient(to right, green 50%, black 50%);
+  background: linear-gradient(to right, yellow 50%, dark green 50%);
   min-height: 100vh;
 }
