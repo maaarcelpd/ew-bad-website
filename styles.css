@@ -1,13 +1,13 @@
 .color-box { background-color:  green;
-           width: 4000px;
-           height: 4000px;
+           width: 500px;
+           height: 500px;
            border: 2px solid black;
            margin: 8px;
            position: relative;
            float: left;}
 .color-box2 { background-color: yellow;
-            width: 2000px;
-           height: 4000px;
+            width: 500px;
+           height: 500px;
            padding: 6px;
            position: absolute;}
 p { background-color: brown;
@@ -32,33 +32,33 @@ p { background-color: brown;
   object-fit: cover;
 }
 
-.cat-gallery img:nth-child(1) {
+.weirdo-gallery img:nth-child(1) {
   width: 180px;
   height: 120px;
   position: absolute;
 }
 
-.cat-gallery img:nth-child(2) {
+.weirdo-gallery img:nth-child(2) {
   width: 260px;
   height: 175px;
 }
 
-.cat-gallery img:nth-child(3) {
+.weirdo-gallery img:nth-child(3) {
   width: 140px;
   height: 210px;
 }
 
 .home-page {
   background-color: dark green;
-  min-height: 1000vh;
+  min-height: 500vh;
 }
 
 .page-two {
   background-color: yellow;
-  min-height: 1000vh;
+  min-height: 500vh;
 }
 
 .page-three {
   background: linear-gradient(to right, yellow 50%, dark green 50%);
-  min-height: 1000vh;
+  min-height: 500vh;
 }
