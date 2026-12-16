@@ -1,17 +1,17 @@
-.color-box { background-color: dark green;
-           width: 40px;
-           height: 20px;
+.color-box { background-color:  green;
+           width: 4000px;
+           height: 4000px;
            border: 2px solid black;
            margin: 8px;
            position: relative;
            float: left;}
 .color-box2 { background-color: yellow;
-            width: 20px;
-           height: 40px;
+            width: 2000px;
+           height: 4000px;
            padding: 6px;
            position: absolute;}
 p { background-color: brown;
- color: white;
+ color: black;
  padding: 4px;
  margin: 10px;
  position: relative;
@@ -50,15 +50,15 @@ p { background-color: brown;
 
 .home-page {
   background-color: dark green;
-  min-height: 100vh;
+  min-height: 1000vh;
 }
 
 .page-two {
   background-color: yellow;
-  min-height: 100vh;
+  min-height: 1000vh;
 }
 
 .page-three {
   background: linear-gradient(to right, yellow 50%, dark green 50%);
-  min-height: 100vh;
+  min-height: 1000vh;
 }
